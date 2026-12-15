@@ -1,0 +1,39 @@
+# ===== Visual Studio / MFC 编译产物 =====
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+ipch/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.exe
+*.dll
+*.tlog
+*.log
+*.lastbuildstate
+*.manifest
+*.res
+*.pch
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# ===== VS 用户特定 / 缓存（含 450M 的 .vs）=====
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.aps
+
+# ===== 我的调试备份目录 =====
+_backup_*/
